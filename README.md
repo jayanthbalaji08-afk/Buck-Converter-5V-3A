@@ -20,6 +20,14 @@ A small 2-layer buck converter board designed in KiCad 9. It steps a 7-25 V inpu
 | Capacitors | 10 uF input, 2x 22 uF output, 100 nF, 47 pF |
 | Board | 30.6 x 11.2 mm, 2 layers, 1.6 mm, 11 components |
 
+## PCB layout
+
+Routed tracks and filled copper zones, one image per layer (bottom layer shown mirrored, as seen from underneath).
+
+![Top copper](docs/images/layout-top-copper.png)
+
+![Bottom copper](docs/images/layout-bottom-copper.png)
+
 ## Repository layout
 
 ```
