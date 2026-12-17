@@ -18,6 +18,7 @@ A small 2-layer buck converter board designed in KiCad 9. It steps a 7-25 V inpu
 | Feedback divider | 158 k / 30.1 k (sets 5 V from the 0.8 V reference) |
 | Inductor | 6.8 uH (Sunlord SWPA5040S) |
 | Capacitors | 10 uF input, 2x 22 uF output, 100 nF, 47 pF |
+| 3D model | AP63300 STEP model included in `hardware/3dmodels/` |
 | Board | 30.6 x 11.2 mm, 2 layers, 1.6 mm, 11 components |
 
 ## PCB layout
